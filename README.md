@@ -92,8 +92,6 @@ Please strictly follow the following instructions before running the system in G
 ## Security:
 1. seed account not longer be inserted via server-side script but rather directly in database server (long term aim, it will become only able to access via a 'portal')
 
------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 # Aglaia System V3 FAQ
 
 * Q: Will the data from SQLite3 database being migrated to V3?
@@ -117,8 +115,6 @@ Please strictly follow the following instructions before running the system in G
 * Q: Will there be an .exe format of Aglaia System?
 * A: No and never will be released for maximum flexibility
 
------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 * Q: How to setup a Aglaia Database server?
 * A: Just like how to setup a PostgreSQL server, but I might release an instruction for that
 
@@ -131,10 +127,11 @@ Please strictly follow the following instructions before running the system in G
 * Q: Can I add hex bytes array writing in Aglaia system?
 * A: Refer to the FAQ above related to code editing. But I would sincerely warn you that hex bytes array writing is commonly used for logically destroying the machine and if someone's machine is destroyed because of this, I ain't gonna be responsible for your hex bytes array writing as I didn't add it but you
 
------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 * Q: Since this is open source, if I have my account banned in an Aglaia System distribution, can I just view the source code, connect to the database server and perform SQL operations?
 * A: No, as the source code released into Github has the PostgreSQL database connection information left blank, meaning you are unable to check any specific database server's information. Don't even expect me to help you so if you are really get banned from an Aglaia System, just file a ban appeal there instead of thinking about nasty ways to solve it
 
 * Q: Will there be other level of account terminations implanted in the future? (e.g. IP address ban, hardware ban etc)?
 * A: No and NEVER will be implanted, initially we are not going to build another Double Counter for this IP address flag, I am also not very that bothered for implanting hardware flag (Off topic: Btw screw Double Counter in any mean)
+
+* Q: Will there be sneek-peak or trailer for Aglaia V3.0?
+* A: If sneek peak then not likely bc no any big progress about Aglaia V3.0, but that doesn't mean no sneek-peak, except all of which are late sneek-peak posted couple of weeks before official trailer (earliest would be 3 months before trailer)
