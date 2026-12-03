@@ -2,8 +2,8 @@
 
 ## Modules used:
 Main script: 
-* sqlite3 (prior to V2) 
-* psycopg (PostgreSQL 3) (after V3)
+* sqlite3 (V2 and prior) 
+* psycopg (PostgreSQL 3) (V3 and after)
 * getpass
 * datetime
 * time
@@ -34,8 +34,8 @@ Client-side:
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Instructions:
-* The entire prototype project is being packaged as a folder which comes with SBA.py (Main part of the project), Client.py (Client-side of the project) and 2 markdown files, including this file you've opened, and the another .md file is about issues found with the project.
-* It is strongly advised to boot the project via Client.py instead of SBA.py directly, although you can directly boot the project in SBA.py
+* The entire prototype project is being packaged as a folder which comes with Aglaia.py (Aglaia_backup2.py if V2 and prior)(Main part of the project), Client.py (Client_backup2.py if V2 and prior)(Client-side of the project) and 2 markdown files, including this file you've opened, and the another .md file is about issues found with the project.
+* It is strongly advised to boot the project via Client.py instead of Aglaia.py directly, although you can directly boot the project in Aglaia.py
 * Any missing python file in the project folder can result in immediate crash
 * Never try to SQL injection, your account will ended up badly
 
@@ -56,12 +56,12 @@ Please strictly follow the following instructions before running the system in G
 4. Click the folder icon at the left of Google Colab, click it
 5. Click 'Mount Drive', the icon should be a folder with Google Drive icon
 6. Paste the following 2 commands into top 2 cells in the Colab notebook which you have created for the system:
-   * !cp drive/MyDrive/SBA_TSS/SBA.py .
-   * !cp drive/MyDrive/SBA_TSS/Client.py .
+   * !cp drive/MyDrive/(folder name)/Aglaia.py .
+   * !cp drive/MyDrive/(folder name)/Client.py .
 7. Run these 2 commands first before running the system
 8. You can run the system via Client.py cell
 
--> The reason why you must mount Google Drive and run the 2 commands above before running the system because Google Colab doesn't support calling another python file while VSCode does, so the developement environment of this system is entirely in VSCode. How Client.py and SBA.py is called in the system is via custom module importing, however this kind of python file calling is NOT supported in Colab and not running those command will return an error because Colab uses built-in module library and the 'custom module' are not in the library. 
+-> The reason why you must mount Google Drive and run the 2 commands above before running the system because Google Colab doesn't support calling another python file while VSCode does, so the developement environment of this system is entirely in VSCode. How Client.py and Aglaia.py is called in the system is via custom module importing, however this kind of python file calling is NOT supported in Colab and not running those command will return an error because Colab uses built-in module library and the 'custom module' are not in the library. 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
