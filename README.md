@@ -65,14 +65,6 @@ Please strictly follow the following instructions before running the system in G
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Future update roadpath:
-1. SQLite as backend will be ditched, instead PostgreSQL will be used, however SQLite may still be kept during transitional period *
-2. After switched to PostgreSQL, hopefully more features will be added
-
-   * The reason why SQLite will be replaced by PostgreSQL because to really support multi-user instead of single user and also SQLite is for local and small sized system but we won't just aim for it
-
------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 # Highlights for Aglaia V3.0
 
 ## New features:
@@ -91,6 +83,11 @@ Please strictly follow the following instructions before running the system in G
 
 ## Security:
 1. seed account not longer be inserted via server-side script but rather directly in database server (long term aim, it will become only able to access via a 'portal')
+
+## Progress:
+1. SQLite -> PostgreSQL statement transformation
+2. GUI implentation
+3. CLI text layout unification
 
 # Aglaia System V3 FAQ
 
