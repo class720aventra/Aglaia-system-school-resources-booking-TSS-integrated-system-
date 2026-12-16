@@ -3310,7 +3310,7 @@ def temp():  #Debug use, when someone accidentally inputted some null values, th
     conn.close()
 
 def S_Version():
-    return "V2.1"
+    return "V2.0"
 
 if __name__ == '__main__':
     try:
